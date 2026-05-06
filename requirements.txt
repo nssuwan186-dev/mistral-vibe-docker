@@ -1,2 +1,2 @@
 mistral-vibe
-cryptography==41.0.7
+cryptography==46.0.7
